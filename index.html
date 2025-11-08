@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escritores Salvadoreños</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #005f73;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 2rem;
+            gap: 2rem;
+        }
+
+        .writer {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            width: 300px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .writer:hover {
+            transform: translateY(-5px);
+        }
+
+        .writer img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .info {
+            padding: 1rem;
+        }
+
+        .info h2 {
+            color: #0a9396;
+            margin-top: 0;
+        }
+
+        .info p {
+            text-align: justify;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Escritores Salvadoreños Destacados</h1>
+        <p>Biografía, obras y legado literario</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Escritor 1 -->
+        <div class="writer">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Salarrue.jpg" alt="Salarrué">
+            <div class="info">
+                <h2>Salarrué (Salvador Salazar Arrué)</h2>
+                <p><strong>Biografía:</strong> Nació en Sonsonate, El Salvador, en 1899. Fue pintor, cuentista y novelista, considerado uno de los máximos exponentes de la literatura salvadoreña del siglo XX.</p>
+                <p><strong>Obra destacada:</strong> “Cuentos de barro” (1933) — una colección de relatos que retrata la vida del campesino salvadoreño con un lenguaje lleno de identidad y poesía.</p>
+                <p><strong>Por qué fue famoso:</strong> Por su estilo único que mezcla lo popular con lo místico, y por haber creado una voz auténticamente salvadoreña dentro de la narrativa latinoamericana.</p>
+            </div>
+        </div>
+
+        <!-- Escritor 2 -->
+        <div class="writer">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Claudia_Lars.jpg" alt="Claudia Lars">
+            <div class="info">
+                <h2>Claudia Lars (Carmen Brannon Vega)</h2>
+                <p><strong>Biografía:</strong> Nació en Armenia, Sonsonate, en 1899. Fue una de las poetas más importantes de El Salvador, y su obra refleja una profunda sensibilidad humana y amor por la naturaleza.</p>
+                <p><strong>Obra destacada:</strong> “Tierra de infancia” (1959) — poemario que evoca los recuerdos y paisajes de su niñez salvadoreña.</p>
+                <p><strong>Por qué fue famosa:</strong> Por su lírica delicada y universal, y por ser una de las primeras mujeres salvadoreñas en alcanzar reconocimiento internacional como poeta.</p>
+            </div>
+        </div>
+
+        <!-- Escritor 3 -->
+        <div class="writer">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Roque_Dalton_1969.jpg" alt="Roque Dalton">
+            <div class="info">
+                <h2>Roque Dalton</h2>
+                <p><strong>Biografía:</strong> Nació en San Salvador en 1935. Fue poeta, ensayista y revolucionario, una de las figuras más influyentes de la literatura y el pensamiento político en Centroamérica.</p>
+                <p><strong>Obra destacada:</strong> “Taberna y otros lugares” (1969) — una mezcla de poesía social y existencial que lo consolidó como un poeta de conciencia latinoamericana.</p>
+                <p><strong>Por qué fue famoso:</strong> Por su compromiso político, su poesía rebelde y su muerte trágica, que lo convirtieron en un símbolo de resistencia cultural y social.</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
